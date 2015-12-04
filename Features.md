@@ -6,8 +6,8 @@
 * object marshalling/demarshalling for jms with jackson
 
 # Features - level 2
-* support for "massive" data receiving at fronted
-* UI (Angular?) for displaying live / historic data
+* source for sending massive amount of data to frontend
+* UI (Angular?) for displaying live / historic data 
 
 # Fetures - level 3
 * microservices + spring cloud
